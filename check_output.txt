@@ -1,0 +1,10 @@
+d, reciprocal enclosing endpoints, rounded display 3 0.515545602052 0.515545602066
+d, reciprocal enclosing endpoints, rounded display 4 0.456458667317 0.456458667327
+d, reciprocal enclosing endpoints, rounded display 8 0.366062652870 0.366062652882
+d, reciprocal enclosing endpoints, rounded display 16 0.317583963716 0.317583963726
+126 lists up to order; constant payoff, average polynomial x**3 - 3*x**2 + 9*x/4 - 3/8 norm <=1.9: 28
+Hesse orbit exact, rank-one failure, success 4/3 - sqrt(3)/3
+d,r,m,nullity,rank excess 24 2 34 1 9
+d,r,m,nullity,rank excess 60 3 139 1 18
+d,r,m,nullity,rank excess 96 2 116 1 19
+whitening, PSD but oversized branch, permutation convexity, both variational forms passed
